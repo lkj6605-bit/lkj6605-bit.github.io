@@ -52,7 +52,7 @@ a{color:var(--accent)}
   padding:clamp(64px,14vw,120px) max(22px,calc(50% - var(--maxw)/2)) clamp(38px,7vw,60px);
   background:#0f4c5c;
   background-image:linear-gradient(180deg,rgba(8,30,38,.62) 0%,rgba(8,30,38,.44) 45%,rgba(8,30,38,.82) 100%),
-    url('images/27_20261130_105931.jpg');
+    url('images/m/27_20261130_105931.jpg');
   background-size:cover;background-position:center 45%;
 }
 .hero .eyebrow{
@@ -140,6 +140,10 @@ figcaption .pnum{display:inline-block;margin-right:8px;font-size:11.5px;font-wei
 .copy{max-width:var(--maxw);margin:0 auto;padding:0 22px 46px;font-size:12.5px;color:var(--ink-3)}
 .copy a{color:var(--ink-3)}
 
+@media (min-width:681px){
+  .hero{background-image:linear-gradient(180deg,rgba(8,30,38,.62) 0%,rgba(8,30,38,.44) 45%,rgba(8,30,38,.82) 100%),
+    url('images/27_20261130_105931.jpg')}
+}
 @media (max-width:680px){
   body{font-size:17px;line-height:1.92}
   .photos.gallery{grid-template-columns:1fr}
