@@ -344,7 +344,7 @@ body.nav-open .nav-toggle .i-menu{display:none}
 .cta .inner{
   position:relative;z-index:1;
   display:flex;align-items:center;justify-content:space-between;gap:36px;
-  padding:56px 0;
+  padding-top:56px;padding-bottom:56px;
 }
 .cta h2{
   margin:0 0 10px;font-family:var(--serif);font-weight:500;
@@ -594,7 +594,7 @@ body.nav-open .nav-toggle .i-menu{display:none}
   .split.rev .split-media{order:0}
   .lineup{grid-template-columns:1fr}
   .explore.cols-3{grid-template-columns:1fr}
-  .cta .inner{flex-direction:column;align-items:flex-start;gap:24px;padding:46px 0}
+  .cta .inner{flex-direction:column;align-items:flex-start;gap:24px;padding-top:46px;padding-bottom:46px}
   .foot-grid{grid-template-columns:1fr 1fr;gap:32px}
   .foot-brand{grid-column:1 / -1}
   .store-hero{grid-template-columns:1fr}
