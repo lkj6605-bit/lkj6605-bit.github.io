@@ -8,7 +8,7 @@
 <body>
 <div class="stage"><iframe id="p" src="../index.html" title="390px 미리보기"></iframe></div>
 <script>
-  var q = new URLSearchParams(location.search).get('p');
-  if (q) document.getElementById('p').src = '../' + q;
+  var q = new URLSearchParams(location.search).get('p') || 'index.html';
+  document.getElementById('p').src = '../' + q + (q.indexOf('?') > -1 ? '&' : '?') + 't=' + Date.now();
 </script>
 </body></html>
