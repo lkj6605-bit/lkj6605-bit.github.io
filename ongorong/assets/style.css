@@ -251,7 +251,8 @@ body.nav-open .nav-toggle .i-menu{display:none}
 .divider{border:0;border-top:1px solid var(--line);margin:30px 0}
 
 /* ---------- lineup cards ---------- */
-.lineup{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.lineup{display:grid;grid-template-columns:repeat(auto-fit,minmax(286px,1fr));gap:24px}
+.lineup > .product-card{min-width:0}
 .product-card{
   display:flex;flex-direction:column;overflow:hidden;
   background:var(--paper);border:1px solid var(--line);
@@ -275,6 +276,7 @@ body.nav-open .nav-toggle .i-menu{display:none}
   border:1px solid rgba(94,125,59,.22);
 }
 .tag.solid{background:var(--olive-deep);color:#fff;border-color:transparent}
+.tag.new{background:var(--gold);color:#2B3720;border-color:transparent;font-weight:600;letter-spacing:.04em}
 .product-body{padding:26px 28px 30px;display:flex;flex-direction:column;flex:1}
 .product-body h3{margin:0 0 4px;font-family:var(--serif);font-weight:500;font-size:22px;letter-spacing:-.02em}
 .product-body .en{margin:0 0 16px;font-size:11.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
