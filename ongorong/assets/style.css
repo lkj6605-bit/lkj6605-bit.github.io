@@ -507,7 +507,7 @@ body.nav-open .nav-toggle .i-menu{display:none}
   background:linear-gradient(150deg,#F1EADB,#E8EFDC);
   display:grid;place-items:center;padding:30px;min-height:280px;
 }
-.store-hero .media img{height:250px;width:auto;object-fit:contain;filter:drop-shadow(0 16px 22px rgba(58,74,38,.14))}
+.store-hero .media img{height:250px;width:auto;object-fit:contain;border-radius:16px;box-shadow:0 18px 30px -18px rgba(58,74,38,.38)}
 .store-note{
   display:flex;align-items:center;gap:10px;margin:0;
   padding:12px 16px;border-radius:var(--r-sm);
