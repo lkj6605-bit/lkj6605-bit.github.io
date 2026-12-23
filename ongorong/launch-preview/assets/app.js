@@ -53,9 +53,13 @@
       try { history.replaceState(null, '', '#' + id); }
       catch (e) { location.hash = id; }
     }
-    if (opts.scroll !== false && tabRegion) {
-      var top = tabRegion.getBoundingClientRect().top + window.pageYOffset - 122;
-      window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
+    if (opts.scroll !== false) {
+      var panel = document.querySelector('.panel[data-tab="' + id + '"]');
+      var el = panel || tabRegion;
+      if (el) {
+        var top = el.getBoundingClientRect().top + window.pageYOffset - 118;
+        window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
+      }
     }
   }
 
